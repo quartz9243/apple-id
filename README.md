@@ -22,10 +22,11 @@
 
 ## 购买入口
 
-两个域名指向同一个发卡系统，库存和订单实时同步，任选一个点击进入：
+两个下单域名指向同一个发卡系统，库存和订单实时同步；免费共享走下面第三个入口：
 
 * 小火箭已购专页（直达下单）：[https://id.ningmengid.com/item/69](https://id.ningmengid.com/item/69)
-* 发卡网主站（更多账号与免费共享）：[https://applp.com](https://applp.com)
+* 发卡网主站（更多账号）：[https://applp.com](https://applp.com)
+* 免费共享 Apple ID（每日更新）：[https://ningmengid.com/free-share](https://ningmengid.com/free-share)
 
 ---
 
@@ -33,7 +34,7 @@
 
 - 小火箭已购独享号：买完归你一人所有，已经买过正版小火箭。可以绑定自己的手机号、修改密码和密保。以后小火箭更新直接在 App Store 点更新就行，不用重新买。适合长期使用。
 - 全新美区独享号：纯净的美区个人账号，没买过付费软件，可以自己充礼品卡购买任意海外软件。
-- 免费共享号：主站首页每天会放几个公开账号，适合只装一次试试的人。公共号容易触发风控，遇到锁号去主页换新号就行。
+- 免费共享号：每天更新几个公开账号，适合只装一次试试的人，入口在 https://ningmengid.com/free-share 。公共号容易触发风控，遇到锁号换一个就行。只在 App Store 登录，别登设置和 iCloud。
 
 ---
 
